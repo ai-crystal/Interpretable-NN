@@ -1,0 +1,13 @@
+{
+  "title": "打开黑箱",
+  "subtitle": "神经网络可解释性入门",
+  "pdf": "seeing-the-black-box.pdf",
+  "cover_tag": "INTERPRETABILITY / VOL. 1",
+  "cover_note": "从 1943 年的一个神经元，到 2026 年的一场争论<br>十九章，把可解释性研究的地图走一遍",
+  "back_text": "一个网络把猫认成猫，它内部到底发生了什么？<br>这个问题比深度学习本身还要早。<br><br>这本书从感知机和卷积讲起，经过卷积核可视化、显著性图、类激活映射、LIME 与 SHAP、探针与概念，一路讲到叠加态、稀疏自编码器和电路追踪，最后停在今天仍没有答案的地方。",
+  "keywords": "可解释性, 神经网络, 机制可解释性, 叠加, 稀疏自编码器",
+  "year": "2026",
+  "slug": "01-seeing-the-black-box",
+  "author": "Dr. Dezeming",
+  "back_tags": "神经元　·　感知机　·　卷积网络　·　可视化<br>归因　·　探针　·　电路　·　叠加　·　稀疏自编码器"
+}

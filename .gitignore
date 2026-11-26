@@ -1,0 +1,19 @@
+# 编译中间产物与本地私有资料
+/_private/
+*.tmp
+*.bak
+
+# Python 缓存和本地环境
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+*.log
+
+# 编辑器与操作系统
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

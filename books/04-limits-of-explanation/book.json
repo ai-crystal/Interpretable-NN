@@ -1,0 +1,13 @@
+{
+  "title": "解释的边界",
+  "subtitle": "评测、审计与安全",
+  "pdf": "limits-of-explanation.pdf",
+  "cover_tag": "INTERPRETABILITY / VOL. 4",
+  "cover_note": "一个解释听起来合理，和它真的说明问题<br>是两件完全不同的事",
+  "back_text": "显著性图会被一条随机噪声骗过，漂亮的特征解释可能只是错觉。<br>可解释性要成为工程和监管能用的东西，先得能自己被检验。<br><br>这本书讲忠实性、评测基准、安全审计、探针监控、欺骗检测、模型编辑与人机沟通，也讲这个领域目前最诚实的边界。",
+  "keywords": "可解释性评测, 安全审计, 探针监控, 模型编辑, AI 法规",
+  "year": "2026",
+  "slug": "04-limits-of-explanation",
+  "author": "Dr. Dezeming",
+  "back_tags": "忠实性　·　评测　·　审计　·　探针监控<br>欺骗检测　·　模型编辑　·　人机沟通　·　法规"
+}
