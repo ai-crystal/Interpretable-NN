@@ -9,7 +9,7 @@ import matplotlib.pyplot as plt
 from matplotlib.patches import Circle, Rectangle, Polygon, Arc, Wedge, Ellipse
 from common.figstyle import *
 
-set_book("03-geometry-of-representation")
+set_book("v3-geometry-of-representation")
 
 
 def f01_manifold():

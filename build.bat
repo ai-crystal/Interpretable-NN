@@ -12,7 +12,7 @@ if /i "%SLUG%"=="figures" (
   exit /b %errorlevel%
 )
 if /i "%SLUG%"=="all" (
-  for %%B in (01-seeing-the-black-box 02-features-circuits 03-geometry-of-representation 04-limits-of-explanation) do (
+  for %%B in (v1-seeing-the-black-box v2-features-circuits v3-geometry-of-representation v4-limits-of-explanation) do (
     call "%~dp0build-%%B.bat"
     if errorlevel 1 exit /b 1
   )

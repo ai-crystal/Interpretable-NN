@@ -7,6 +7,6 @@
 **Dr. Dezeming**　·　2026
 
 <p class="cover-links">
-<a href="#/books/01-seeing-the-black-box/README">开始阅读</a>
+<a href="#/books/v1-seeing-the-black-box/README">开始阅读</a>
 <a href="#/README">书目与下载</a>
 </p>

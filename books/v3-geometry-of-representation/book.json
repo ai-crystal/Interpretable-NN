@@ -1,0 +1,13 @@
+{
+  "title": "表征的几何",
+  "subtitle": "探针、概念与空间结构",
+  "pdf": "v3-geometry-of-representation.pdf",
+  "cover_tag": "INTERPRETABILITY / VOL. 3",
+  "cover_note": "隐藏层不是一个数字列表<br>它是一个有方向、有距离、有形状的空间",
+  "back_text": "探针能读出信息，却读不出网络是否在用这些信息。<br>相似度能量出两层有多像，却说不清它们差在哪里。<br><br>这本书从线性探针讲到 CKA、本征维度、概念擦除、因果追踪与世界模型，讨论怎样从表征的几何形状里，读出模型对世界的理解。",
+  "keywords": "表征分析, 探针, CKA, 概念擦除, 世界模型",
+  "year": "2026",
+  "slug": "v3-geometry-of-representation",
+  "author": "Dr. Dezeming",
+  "back_tags": "线性探针　·　相似度　·　本征维度　·　概念几何<br>因果追踪　·　世界模型　·　多模态　·　普适性"
+}

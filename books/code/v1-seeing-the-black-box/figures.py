@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""《打开黑箱》全部插图。运行后输出到 books/01-seeing-the-black-box/images/chNN/。"""
+"""《打开黑箱》全部插图。运行后输出到 books/v1-seeing-the-black-box/images/chNN/。"""
 import sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
@@ -9,7 +9,7 @@ import matplotlib.pyplot as plt
 from matplotlib.patches import Circle, Rectangle, FancyArrowPatch, Polygon, Arc, Wedge
 from common.figstyle import *
 
-set_book("01-seeing-the-black-box")
+set_book("v1-seeing-the-black-box")
 
 RNG = np.random.default_rng(7)
 

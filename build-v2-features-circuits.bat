@@ -2,6 +2,6 @@
 setlocal
 if exist "%SystemRoot%\System32\chcp.com" "%SystemRoot%\System32\chcp.com" 65001 >nul
 cd /d "%~dp0"
-call "%~dp0build_book.bat" 02-features-circuits %1
+call "%~dp0build_book.bat" v2-features-circuits %1
 if /i not "%~1"=="--batch" pause
 exit /b %errorlevel%

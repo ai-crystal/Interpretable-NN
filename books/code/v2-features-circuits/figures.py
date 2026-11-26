@@ -9,7 +9,7 @@ import matplotlib.pyplot as plt
 from matplotlib.patches import Circle, Rectangle, Polygon, FancyBboxPatch, Arc
 from common.figstyle import *
 
-set_book("02-features-circuits")
+set_book("v2-features-circuits")
 
 
 def f01_levels():

@@ -16,10 +16,10 @@ python -m pip install -r books/build/requirements.txt
 双击根目录的 `build-all.bat` 构建四册，或双击某一册的入口：
 
 ```text
-build-01-seeing-the-black-box.bat
-build-02-features-circuits.bat
-build-03-geometry-of-representation.bat
-build-04-limits-of-explanation.bat
+build-v1-seeing-the-black-box.bat
+build-v2-features-circuits.bat
+build-v3-geometry-of-representation.bat
+build-v4-limits-of-explanation.bat
 ```
 
 每册入口会依次做四件事：检查依赖、生成插图、排版 PDF、校验文本。
@@ -27,9 +27,9 @@ build-04-limits-of-explanation.bat
 命令行等价操作：
 
 ```bash
-python books/build/render_figures.py --book 01-seeing-the-black-box
-python books/build/build.py --book 01-seeing-the-black-box
-python books/build/checks/verify_pdf_text.py --book 01-seeing-the-black-box
+python books/build/render_figures.py --book v1-seeing-the-black-box
+python books/build/build.py --book v1-seeing-the-black-box
+python books/build/checks/verify_pdf_text.py --book v1-seeing-the-black-box
 ```
 
 只重画插图：

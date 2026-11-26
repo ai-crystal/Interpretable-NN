@@ -9,7 +9,7 @@ import matplotlib.pyplot as plt
 from matplotlib.patches import Circle, Rectangle, Polygon, FancyBboxPatch
 from common.figstyle import *
 
-set_book("04-limits-of-explanation")
+set_book("v4-limits-of-explanation")
 
 
 def f01_properties():
