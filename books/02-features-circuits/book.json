@@ -1,7 +1,7 @@
 {
   "title": "特征、电路与叠加",
   "subtitle": "机制可解释性的方法与问题",
-  "pdf": "features-circuits.pdf",
+  "pdf": "v2-features-circuits.pdf",
   "cover_tag": "INTERPRETABILITY / VOL. 2",
   "cover_note": "把网络看成特征与特征的运算<br>再从一条方向走到一整条电路",
   "back_text": "如果每个神经元都同时管着好几件事，我们还能读懂网络吗？<br>叠加态给出了一个悲观的答案，稀疏自编码器给出了一个昂贵的出路。<br><br>这本书讲机制可解释性的核心工具：特征方向、叠加的数学、稀疏字典、注意力电路、因果干预与自动归因，也讲这些工具在哪里失效。",

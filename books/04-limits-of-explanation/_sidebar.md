@@ -18,4 +18,4 @@
 - **附录**
   - [附录 A 进一步阅读](/books/04-limits-of-explanation/appendix/appendix.md)
 
-- <a href="/output/limits-of-explanation.pdf" target="_blank" rel="noopener" data-router-ignore>下载 PDF</a>
+- <a href="/output/v4-limits-of-explanation.pdf" target="_blank" rel="noopener" data-router-ignore>下载 PDF</a>

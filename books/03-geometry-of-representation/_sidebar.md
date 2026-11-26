@@ -18,4 +18,4 @@
 - **附录**
   - [附录 A 进一步阅读](/books/03-geometry-of-representation/appendix/appendix.md)
 
-- <a href="/output/geometry-of-representation.pdf" target="_blank" rel="noopener" data-router-ignore>下载 PDF</a>
+- <a href="/output/v3-geometry-of-representation.pdf" target="_blank" rel="noopener" data-router-ignore>下载 PDF</a>

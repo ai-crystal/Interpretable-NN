@@ -26,4 +26,4 @@
 - **附录**
   - [附录 A 术语中英对照](/books/01-seeing-the-black-box/appendix/appendix.md)
 
-- <a href="/output/seeing-the-black-box.pdf" target="_blank" rel="noopener" data-router-ignore>下载 PDF</a>
+- <a href="/output/v1-seeing-the-black-box.pdf" target="_blank" rel="noopener" data-router-ignore>下载 PDF</a>

@@ -1,12 +1,12 @@
 # 特征、电路与叠加
 
-> 机制可解释性的方法与问题
+> 网络里的特征、特征之间的运算，以及它们为什么纠缠
 
 这一册讲机制可解释性的主干。特征为什么可以被看成方向，叠加态为什么会让概念挤在一起，稀疏自编码器和跨层字典怎么把它们拆开，注意力电路怎么组织，因果干预怎么做才算数。书里既有方法的原理，也有方法失效的地方，适合读完入门材料之后想往下走一层的读者。
 
 共 13 章 · 62 页
 
-[从第 1 章开始](chapters/ch01.md)　·　<a href="../../output/features-circuits.pdf" target="_blank" rel="noopener" data-router-ignore>下载本册 PDF</a>
+[从第 1 章开始](chapters/ch01.md)　·　<a href="../../output/v2-features-circuits.pdf" target="_blank" rel="noopener" data-router-ignore>下载本册 PDF</a>
 
 ## 目录
 
