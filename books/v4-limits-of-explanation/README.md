@@ -4,7 +4,7 @@
 
 这一册讲可解释性怎么被检验、怎么被使用。归因方法怎么体检，字典和电路怎么评价，审计和监控怎么做，欺骗和隐藏动机能不能被发现，模型编辑和遗忘的边界在哪里，人和制度又如何接住这些技术。书里对承诺保持审慎，对局限讲得比较直。
 
-共 11 章 · 105 页
+共 11 章 · 69 页
 
 [从第 1 章开始](chapters/ch01.md)　·　<a href="https://ai-crystal.github.io/Interpretable-NN/output/v4-limits-of-explanation.pdf" target="_blank" rel="noopener" data-router-ignore>下载本册 PDF</a>
 

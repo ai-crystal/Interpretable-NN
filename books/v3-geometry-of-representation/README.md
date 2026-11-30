@@ -4,7 +4,7 @@
 
 这一册讲表征分析。探针能读出什么，相似度能量出什么，维度能说明什么，概念在空间里是什么形状，知识存在哪里，世界模型有没有坐标。书里把几何直觉和因果实验放在一起，适合想理解模型内部空间结构的读者。
 
-共 11 章 · 119 页
+共 11 章 · 79 页
 
 [从第 1 章开始](chapters/ch01.md)　·　<a href="https://ai-crystal.github.io/Interpretable-NN/output/v3-geometry-of-representation.pdf" target="_blank" rel="noopener" data-router-ignore>下载本册 PDF</a>
 
