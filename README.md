@@ -14,10 +14,10 @@
 
 | 册 | 书名 | 一句话 | 页数 | 在线阅读 | PDF |
 | --- | --- | --- | ---: | --- | --- |
-| 01 | [打开黑箱](books/v1-seeing-the-black-box/README.md) | 从感知机到单义神经元 | 181 | [阅读](books/v1-seeing-the-black-box/README.md) | <a href="output/v1-seeing-the-black-box.pdf" target="_blank" rel="noopener" data-router-ignore>下载</a> |
-| 02 | [特征、电路与叠加](books/v2-features-circuits/README.md) | 网络里的特征、特征之间的运算，以及它们为什么纠缠 | 127 | [阅读](books/v2-features-circuits/README.md) | <a href="output/v2-features-circuits.pdf" target="_blank" rel="noopener" data-router-ignore>下载</a> |
-| 03 | [表征的几何](books/v3-geometry-of-representation/README.md) | 从隐藏层的空间结构里读出模型对世界的理解 | 119 | [阅读](books/v3-geometry-of-representation/README.md) | <a href="output/v3-geometry-of-representation.pdf" target="_blank" rel="noopener" data-router-ignore>下载</a> |
-| 04 | [解释的边界](books/v4-limits-of-explanation/README.md) | 解释怎么被检验，又怎么用在审计与安全上 | 105 | [阅读](books/v4-limits-of-explanation/README.md) | <a href="output/v4-limits-of-explanation.pdf" target="_blank" rel="noopener" data-router-ignore>下载</a> |
+| 01 | [打开黑箱](books/v1-seeing-the-black-box/README.md) | 从感知机到单义神经元 | 181 | [阅读](books/v1-seeing-the-black-box/README.md) | <a href="https://ai-crystal.github.io/Interpretable-NN/output/v1-seeing-the-black-box.pdf" target="_blank" rel="noopener" data-router-ignore>下载</a> |
+| 02 | [特征、电路与叠加](books/v2-features-circuits/README.md) | 网络里的特征、特征之间的运算，以及它们为什么纠缠 | 127 | [阅读](books/v2-features-circuits/README.md) | <a href="https://ai-crystal.github.io/Interpretable-NN/output/v2-features-circuits.pdf" target="_blank" rel="noopener" data-router-ignore>下载</a> |
+| 03 | [表征的几何](books/v3-geometry-of-representation/README.md) | 从隐藏层的空间结构里读出模型对世界的理解 | 119 | [阅读](books/v3-geometry-of-representation/README.md) | <a href="https://ai-crystal.github.io/Interpretable-NN/output/v3-geometry-of-representation.pdf" target="_blank" rel="noopener" data-router-ignore>下载</a> |
+| 04 | [解释的边界](books/v4-limits-of-explanation/README.md) | 解释怎么被检验，又怎么用在审计与安全上 | 105 | [阅读](books/v4-limits-of-explanation/README.md) | <a href="https://ai-crystal.github.io/Interpretable-NN/output/v4-limits-of-explanation.pdf" target="_blank" rel="noopener" data-router-ignore>下载</a> |
 
 ## 怎么读
 
